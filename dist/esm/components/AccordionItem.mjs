@@ -46,11 +46,11 @@ const WrappedItem = memo(({ forwardedRef, itemRef, state, toggle, className, dis
 				...transitionStyle,
 				...contentProps?.style
 			},
-			className: bem("szh-accordion", "item-content")(contentProps?.className, state),
+			className: bem(ACCORDION_BLOCK, "item-content")(contentProps?.className, state),
 			children: /* @__PURE__ */ jsx("div", {
 				...mergeProps(_panelProps, panelProps),
 				ref: panelRef,
-				className: bem("szh-accordion", "item-panel")(panelProps?.className, state),
+				className: bem(ACCORDION_BLOCK, "item-panel")(panelProps?.className, state),
 				children: getRenderNode(children, itemState)
 			})
 		})]
