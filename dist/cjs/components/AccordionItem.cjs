@@ -47,11 +47,11 @@ const WrappedItem = (0, react.memo)(({ forwardedRef, itemRef, state, toggle, cla
 				...transitionStyle,
 				...contentProps?.style
 			},
-			className: require_bem.bem("szh-accordion", "item-content")(contentProps?.className, state),
+			className: require_bem.bem(require_constants.ACCORDION_BLOCK, "item-content")(contentProps?.className, state),
 			children: /* @__PURE__ */ (0, react_jsx_runtime.jsx)("div", {
 				...require_mergeProps.mergeProps(_panelProps, panelProps),
 				ref: panelRef,
-				className: require_bem.bem("szh-accordion", "item-panel")(panelProps?.className, state),
+				className: require_bem.bem(require_constants.ACCORDION_BLOCK, "item-panel")(panelProps?.className, state),
 				children: getRenderNode(children, itemState)
 			})
 		})]

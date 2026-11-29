@@ -8,6 +8,9 @@ export default defineConfig({
     moduleSideEffects: false,
     propertyReadSideEffects: false
   },
+  optimization: {
+    inlineConst: false
+  },
   transform: {
     target: ['es2020'],
     assumptions: {
