@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@szhsin/react-accordion": "file:..",
-    "next": "^16.4.6",
+    "next": "^16.5.0",
     "react": "file:../node_modules/react",
     "react-dom": "file:../node_modules/react-dom"
   },
@@ -19,7 +19,7 @@
     "@types/react": "file:../node_modules/@types/react",
     "@types/react-dom": "file:../node_modules/@types/react-dom",
     "eslint": "^10.16.0",
-    "eslint-config-next": "^16.4.6",
+    "eslint-config-next": "^16.5.0",
     "typescript": "^6.0.3"
   }
 }
