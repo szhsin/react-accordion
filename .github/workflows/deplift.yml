@@ -2,7 +2,7 @@ name: Dependency update (deplift)
 
 on:
   schedule:
-    - cron: '0 16 * * 5'
+    - cron: '5 0 * * 6' # every Saturday at 00:05 UTC
   workflow_dispatch:
 
 jobs:
