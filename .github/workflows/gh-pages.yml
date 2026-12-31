@@ -11,7 +11,7 @@ on:
 
 jobs:
   gh-pages:
-    uses: szhsin/shared-workflows/.github/workflows/gh-pages.yml@master
+    uses: szhsin/shared-workflows/.github/workflows/gh-pages.yml@v2
     permissions:
       contents: read
       pages: write
